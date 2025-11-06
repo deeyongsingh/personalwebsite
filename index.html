@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my website</title>
+</head>
+<style>
+  *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: "Poppins", sans-serif;
+}
+html,body{
+ background-color: #f9f9f9;
+ height: 100%;
+ width: 100%;
+}
+.navbar{
+    background-color:#222;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px ;
+}
+.logo{
+    color: white;
+    font-size: 24px;
+    font-weight: 700px;
+}
+.navlist{
+    list-style: none;
+    display: flex;
+}
+.navlist li{
+    margin-left: 30px;
+}
+.navlist a{
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500px;
+    transition: 0.3s;
+}
+.navlist a:hover{
+    color:#F39C15;
+    border-bottom: 2px solid #F39C15;
+    padding-bottom: 4px;
+}
+.hero{
+   height: 90vh;
+   background: linear-gradient(rgba(0,0,0,0.5)),url(./image/img1.jpg) no-repeat center/cover;
+   display: flex;
+   flex-direction: column;
+   color: white;
+   justify-content: center;
+   align-items: center;
+   padding: 0px 20px ;
+  
+}
+.hero h1 {
+      font-size: 56px;
+      font-weight: 700;
+      margin-bottom: 15px;
+      line-height: 1.2;
+    }
+    font{
+        color: #F39C12;
+    }
+.hero p {
+      font-size: 20px;
+      margin-bottom: 25px;
+      max-width: 600px;
+      text-align: center;
+    }
+    .btn{
+        background-color: #F39C12;
+        color: white;
+        padding: 12px 30px;
+        border-radius: 30px;
+        border: none;
+        font-size: 16px;
+        font-weight: 500px;
+        transition: 0.3s;
+    }
+    .btn a{
+      text-decoration: none;
+      color: white;
+      cursor: pointer;
+    }
+    .btn:hover{
+        background: #d48036;
+      cursor: pointer;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      transform:translateY(-3px);
+    }
+    footer{
+        background-color: #222222;
+        text-align: center;
+        justify-content: center;
+        color: white;
+        padding: 20px;
+        margin-top: 50px;
+    }
+
+    
+</style>
+<body>
+      <nav class="navbar">
+    <div class="logo"><b>MyWebsite</b></div>
+    <ul class="navlist">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <h1>Welcome to <font>MyWebsite</font></h1>
+    <p>Empowering businesses with modern web solutions. Let's build something great together.</p>
+    <button class="btn"><a href="services.html">Explore Services</a></button>
+  </div>
+
+  <footer>
+    <p>© 2025 <font>MyWebsite.</font> All rights reserved.</p>
+  </footer>
+</body>
+</html>
